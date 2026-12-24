@@ -1,4 +1,4 @@
-# OpsPilot AI — free portfolio prototype
+# AVENOR — free portfolio prototype
 
 This is a functional prototype for an AI business operations copilot. It includes:
 - Company document upload and question answering (TXT, MD, CSV, PDF, DOCX)
